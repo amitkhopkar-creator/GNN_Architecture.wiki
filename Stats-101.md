@@ -69,3 +69,6 @@ How to Interpret the Number (r):
 
 • (r = 0): No linear relationship at all. The points look like a random cloud.
 
+• Value strength: The closer the number is to (+1) or (-1) (e.g., (0.85) or (-0.72)), the stronger and tighter the relationship is. The closer it is to (0) (e.g., (0.15)), the weaker it is.
+
+Going back to our height and weight example: whether you measure height in metres, centimetres, or inches, the correlation (r) will remain exactly the same.
