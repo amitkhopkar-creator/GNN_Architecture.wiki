@@ -44,7 +44,12 @@ Similarly if x and y are lower than x-bar and y-bar w multiply two negative numb
 
 Adding up all these numbers gives a positive overall covariance.
 
-covariance signals the direction (positive or negative) but the number could be arbitrary. For e.g. if height in meters Vs weight in Kg is measured, we get one covariance output. If instead the heights is in cms, the covariance output changes significantly.
+
+If a datapoint (x,y) is such that x might be lower than x-bar and y might be higher than y-bar, then the multiplication yields a negative number. Similarly when x is greater than x-bar and y is lower than y-bar, then again the multiplication yields a negative number.
+
+ The sum of all such negative numbers gives us a negative Covariance. 
+
+Covariance signals the direction (positive or negative) but the number could be arbitrary. For e.g. if height in meters Vs weight in Kg is measured, we get one covariance output. If instead the heights is in cms, the covariance output changes significantly.
 
 Therefore covariance confirms directionality but the number if not much useful.
  
