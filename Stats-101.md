@@ -14,6 +14,7 @@ arrange numbers in the dataset in an ascending list and pick the number in the c
 
 Most repeated. There is always one mean and one median but there may be multiple modes.
 
+
 ### Variance
 
 Variance measures how one number in the dataset spread out from its own mean. A measurement of how far each number in a data set is from the mean and thus from every other number in the set. Variance is often depicted by this symbol: σ2
@@ -72,3 +73,27 @@ How to Interpret the Number (r):
 • Value strength: The closer the number is to (+1) or (-1) (e.g., (0.85) or (-0.72)), the stronger and tighter the relationship is. The closer it is to (0) (e.g., (0.15)), the weaker it is.
 
 Going back to our height and weight example: whether you measure height in metres, centimetres, or inches, the correlation (r) will remain exactly the same.
+
+-----------------------
+
+We actually do not multiply by $2n$ in the standard definition of Mean Squared Error (MSE). The standard MSE formula divides only by $n$, the total number of data points:
+$$\text{MSE} = \frac{1}{n} \sum_{i=1}^{n} (y_i - \hat{y}_i)^2$$ 
+
+However, you are likely seeing the $2n$ (specifically $\frac{1}{2n}$) in the cost function (or loss function) used during Gradient Descent for machine learning algorithms like linear regression.
+Here is exactly why that extra $2$ is added to the denominator:
+
+#### 1. It makes the calculus cleaner
+
+When training a machine learning model, we want to minimize the error using calculus. This involves taking the derivative (the gradient) of the cost function with respect to the model's weights.
+According to the power rule in calculus, when you take the derivative of a squared term like $(x)^2$, the exponent $2$ moves to the front:
+$$\frac{d}{dx}(x^2) = 2x$$ 
+
+#### 2. The 2s cancel each other out
+
+If our cost function has a $2$ in the denominator ($\frac{1}{2n}$), the $2$ from the derivative and the $2$ in the denominator perfectly cancel each other out:
+$$\frac{d}{dx} \left( \frac{1}{2n} (x)^2 \right) = \frac{1}{2n} \cdot 2x = \frac{1}{n}x$$ 
+This leaves us with a much cleaner gradient formula without any messy constants left over.
+
+#### 3. It doesn't change the final answer
+Multiplying the entire cost function by a constant factor like $\frac{1}{2}$ changes the value of the cost, but it does not change where the minimum occurs. The values of the weights that give you the lowest possible error will be exactly the same whether you divide by $n$ or $2n$.
+
