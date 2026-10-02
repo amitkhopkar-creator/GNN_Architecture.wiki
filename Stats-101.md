@@ -5,11 +5,17 @@ There are several measures of central tendency such as Mean, Median and Mode for
 
 ### Mean
 
-Mean is calculated by adding all the elements in the the dataset and dividing by the count of numbers for a population mean and dividing by n-1 for a sample mean.
+Mean is calculated by adding all the elements in the the dataset and dividing by the count of numbers for a population mean (u) and for a sample mean (x-bar).
 
 ### Median
+arrange numbers in the dataset in an ascending list and pick the number in the centre
 
 ### Mode
 
-Most repeted
+Most repeated
+
+### Variance
+
+Variance measures how one number in the dataset spread out from its own mean. A measurement of how far each number in a data set is from the mean and this from every other number in the set
+Variance is calculated by squaring each number, adding all the numbers and dividing by the number of numbers. 
 
