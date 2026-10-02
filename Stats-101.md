@@ -75,6 +75,7 @@ How to Interpret the Number (r):
 Going back to our height and weight example: whether you measure height in metres, centimetres, or inches, the correlation (r) will remain exactly the same.
 
 -----------------------
+### In the (MSE) mean squared error formula why do we multiply by 2n instead on n the number of data points?
 
 We actually do not multiply by $2n$ in the standard definition of Mean Squared Error (MSE). The standard MSE formula divides only by $n$, the total number of data points:
 $$\text{MSE} = \frac{1}{n} \sum_{i=1}^{n} (y_i - \hat{y}_i)^2$$ 
