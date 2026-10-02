@@ -102,20 +102,27 @@ Multiplying the entire cost function by a constant factor like $\frac{1}{2}$ cha
 
 Here is how that cancellation looks in action when you take the partial derivatives to find the minimum.
 Let's assume a simple linear regression model where the prediction is $\hat{y}_i = wx_i + b$.
+
 The modified loss function (often called Mean Squared Error Loss or Cost Function) is:
 $$J(w, b) = \frac{1}{2n} \sum_{i=1}^{n} ( (wx_i + b) - y_i )^2$$ 
+
 ------------------------------
 
 #### 1. Partial Derivative with respect to the weight (w)
 
 To update the weight using gradient descent, we find the partial derivative of the loss function with respect to w. We apply the chain rule:
 
-   1. Bring the exponent 2 to the front.
-   2. Multiply by the derivative of the inside with respect to w (which is $x_i$).
+* Bring the exponent 2 to the front.
+* Multiply by the derivative of the inside with respect to w (which is $x_i$).
+
 
 $$\frac{\partial J}{\partial w} = \frac{1}{\cancel{2}n} \sum_{i=1}^{n} \cancel{2}((wx_i + b) - y_i) \cdot x_i$$ 
+
 This simplifies beautifully to a clean average:
+
+
 $$\frac{\partial J}{\partial w} = \frac{1}{n} \sum_{i=1}^{n} (\hat{y}_i - y_i)x_i$$ 
+
 ------------------------------
 
 #### 2. Partial Derivative with respect to the bias (b)
@@ -124,6 +131,7 @@ We do the exact same thing for the bias. The derivative of the inside with respe
 $$\frac{\partial J}{\partial b} = \frac{1}{\cancel{2}n} \sum_{i=1}^{n} \cancel{2}((wx_i + b) - y_i) \cdot 1$$ 
 This simplifies to:
 $$\frac{\partial J}{\partial b} = \frac{1}{n} \sum_{i=1}^{n} (\hat{y}_i - y_i)$$ 
+
 ------------------------------
 
 #### Summary of Gradient Descent Updates
@@ -132,6 +140,7 @@ Because that 2 cancelled out, your final gradient descent update rules contain n
 
 * $w = w - \alpha \cdot \frac{1}{n} \sum (\hat{y}_i - y_i)x_i$
 * $b = b - \alpha \cdot \frac{1}{n} \sum (\hat{y}_i - y_i)$
+
 
 (Where α is your learning rate).
 Are you writing this algorithm from scratch in Python/NumPy, or are you currently focusing on proving the math behind convex optimization?
