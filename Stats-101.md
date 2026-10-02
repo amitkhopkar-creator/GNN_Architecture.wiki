@@ -316,6 +316,7 @@ Look closely at that result:
 Because the second derivative $\frac{\partial^2 J}{\partial w^2} > 0$ (and the full Hessian matrix is what mathematicians call Positive Semi-Definite), the MSE function is globally convex.
 
 #### The Conclusion:
+
 Because the math guarantees the function is a perfect bowl shape that only bends upward, we do not need to calculate the second derivative during training. We already know ahead of time that there are absolutely no peaks or saddle points. The only place where the first derivatives equal zero is the absolute global minimum.
 Now that the calculus and the stopping conditions make sense, would you like to:
 
@@ -358,15 +359,19 @@ $$\nabla J = \begin{bmatrix} \frac{\partial J}{\partial w_1} \\ \frac{\partial J
 Thanks to the Chain Rule we just reviewed, look at how beautiful the math remains. For any specific weight $w_j$ (like the 42nd feature's weight), its partial derivative is exactly the same concept as before:
 
 $$\frac{\partial J}{\partial w_j} = \frac{1}{n} \sum_{i=1}^{n} (\hat{y}_i - y_i) \cdot \mathbf{x_{i,j}}$$ 
+
 (Where $\mathbf{x_{i,j}}$ is the value of the $j$-th feature for the $i$-th data point).
 
 #### 4. The Weight Update Happens Globally
 Instead of writing 100 separate lines of code to update each weight, vector math updates all hundreds of weights in a single calculation:
+
 $$\mathbf{w}_{\text{new}} = \mathbf{w}_{\text{old}} - \alpha \nabla J$$ 
 
 ------------------------------
 
-#### How this applies specifically to ANNs and GNNs## In an ANN (Deep Neural Network)
+### How this applies specifically to ANNs and GNNs
+
+#### In an ANN (Deep Neural Network)
 
 An ANN has multiple layers stacked on top of each other. The output of Layer 1 becomes the input features for Layer 2.
 
@@ -377,12 +382,16 @@ An ANN has multiple layers stacked on top of each other. The output of Layer 1 b
 A GNN handles data structured as nodes and edges (like a social network or molecule).
 
 * The "features" for a specific node are a combination of its own features plus the features of its neighboring nodes (called neighborhood aggregation).
-* Once those neighbor features are blended together, they form a feature vector $\mathbf{x}$ just like an ANN, and the exact same partial derivative calculations are performed to update the graph weights.
+* Once those neighbour features are blended together, they form a feature vector $$\mathbf{x}$$ just like an ANN, and the exact same partial derivative calculations are performed to update the graph weights.
 
 To bridge this directly to your work, let me know:
 
 * Are you trying to understand how Backpropagation handles multiple layers, or are you focusing on how a single layer handles a massive Matrix/Vector input?
-* Would you like to see how we write this elegantly using Matrix notation ($\mathbf{X}^T(\mathbf{\hat{Y}} - \mathbf{Y})$) to drop the summation symbols entirely?
+* Would you like to see how we write this elegantly using Matrix notation 
+
+$$($\mathbf{X}^T(\mathbf{\hat{Y}} - \mathbf{Y})$)$$ 
+
+to drop the summation symbols entirely?
 
 
 
