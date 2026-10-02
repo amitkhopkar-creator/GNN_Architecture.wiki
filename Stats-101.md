@@ -5,7 +5,7 @@ There are several measures of central tendency such as Mean, Median and Mode for
 
 ### Mean
 
-Mean is calculated by adding all the elements in the the dataset and dividing by the count of numbers for a population mean (u) and for a sample mean (x-bar).
+Mean is calculated by adding all the elements in the the dataset and dividing by the count of numbers. For a population mean it is depicted by the letter (u) and for a sample mean its (x-bar).
 
 ### Median
 arrange numbers in the dataset in an ascending list and pick the number in the centre
@@ -16,6 +16,35 @@ Most repeated
 
 ### Variance
 
-Variance measures how one number in the dataset spread out from its own mean. A measurement of how far each number in a data set is from the mean and thus from every other number in the set
-Variance is calculated by squaring each number, adding all the numbers and dividing by the number of numbers. 
+Variance measures how one number in the dataset spread out from its own mean. A measurement of how far each number in a data set is from the mean and thus from every other number in the set. Variance is often depicted by this symbol: σ2
+It is calculated by taking the differences between each number in the data set and the mean, squaring the differences to make them positive, and then dividing the sum of the squares by the number of values in the population. Divide by n-1 for a sample.
 
+
+### Standard Deviation
+It is the square root of variance
+
+### Covariance
+
+For e.g. if we need a model to predict exam scores. we can plot hours of study (x) vs exam score (y) for a group of students. 
+
+#### Positive covariance
+students who study more than the average hours tend to score higher than the average score
+
+#### Negative Covariance
+we could take another example where hours spent playing video games (x) vs exam score (y).
+A higher playing time may lead to a lower score than average.
+
+#### Zero Covariance
+e.g. Students shoe size (x) vs exam scores (y)
+
+Covariance (x,y) = E [(Xi - X-bar) x (yi - y-bar)] / n-1
+
+If a datapoint (x,y) is such that x and y are both greater than x-bar and y-bar respectively then we multiply two positive numbers which leads to a positive result.
+Similarly if x and y are lower than x-bar and y-bar w multiply two negative numbers which leads to a positive result.
+
+Adding up all these numbers gives a positive overall covariance.
+
+covariance signals the direction (positive or negative) but the number could be arbitrary. For e.g. if height in meters Vs weight in Kg is measured, we get one covariance output. If instead the heights is in cms, the covariance output changes significantly.
+
+Therefore covariance confirms directionality but the number if not much useful.
+ 
