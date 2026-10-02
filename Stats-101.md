@@ -12,7 +12,7 @@ arrange numbers in the dataset in an ascending list and pick the number in the c
 
 ### Mode
 
-Most repeated
+Most repeated. There is always one mean and one median but there may be multiple modes.
 
 ### Variance
 
@@ -53,3 +53,19 @@ Covariance signals the direction (positive or negative) but the number could be 
 
 Therefore covariance confirms directionality but the number if not much useful.
  
+
+Correlation (Standardising the Relationship)
+To fix the unit problem, statisticians created Correlation (specifically, Pearson's Correlation Coefficient, written as r).
+
+Correlation takes the covariance and divides it by the product of standard deviations of both variables.
+
+
+Because standard deviation also uses the same units as the data, dividing by them completely strips the units away. It leaves us with a pure, standardized number that always falls between -1 and +1.
+How to Interpret the Number (r):
+
+• (r = +1): A perfect positive linear relationship. If you plot it, all data points sit perfectly on a straight upward line.
+
+• (r = -1): A perfect negative linear relationship. All points sit perfectly on a straight downward line.
+
+• (r = 0): No linear relationship at all. The points look like a random cloud.
+
