@@ -16,6 +16,6 @@ Most repeated
 
 ### Variance
 
-Variance measures how one number in the dataset spread out from its own mean. A measurement of how far each number in a data set is from the mean and this from every other number in the set
+Variance measures how one number in the dataset spread out from its own mean. A measurement of how far each number in a data set is from the mean and thus from every other number in the set
 Variance is calculated by squaring each number, adding all the numbers and dividing by the number of numbers. 
 
