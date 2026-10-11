@@ -57,7 +57,7 @@ Covariance signals the direction (positive or negative) but the number could be 
 Therefore covariance confirms directionality but the number if not much useful.
  
 
-Correlation (Standardising the Relationship)
+#### Correlation (Standardising the Relationship)
 To fix the unit problem, statisticians created Correlation (specifically, Pearson's Correlation Coefficient, written as r).
 
 Correlation takes the covariance and divides it by the product of standard deviations of both variables.
