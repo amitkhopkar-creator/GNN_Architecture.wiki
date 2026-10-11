@@ -38,6 +38,8 @@ A higher playing time may lead to a lower score than average.
 #### Zero Covariance
 e.g. Students shoe size (x) vs exam scores (y)
 
+#### Calculating Covariance
+
 Covariance (x,y) = E [(Xi - X-bar) x (yi - y-bar)] / n-1
 
 If a datapoint (x,y) is such that x and y are both greater than x-bar and y-bar respectively then we multiply two positive numbers which leads to a positive result.
